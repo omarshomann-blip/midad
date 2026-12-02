@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-ar-display: "Amiri", Georgia, serif;
+    --font-ar-sans: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+    --font-en-display: "Playfair Display", Georgia, serif;
+    --font-en-serif: "Source Serif 4", Georgia, serif;
+    --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  }
+
+  body {
+    font-family: var(--font-ar-sans);
+    font-feature-settings: "kern" 1;
+  }
+}
+
+.font-editorial-ar {
+  font-family: var(--font-ar-display);
+}
+
+.font-editorial-en {
+  font-family: var(--font-en-serif);
+}
+
+.font-display-en {
+  font-family: var(--font-en-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth focus ring for archival accessibility */
+:focus-visible {
+  outline: 2px solid #1E3A8A;
+  outline-offset: 2px;
+}
+
+.dark :focus-visible {
+  outline-color: #93C5FD;
+}

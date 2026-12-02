@@ -1,0 +1,6 @@
+{
+  "name": "MIDĀD — محرك الفهم الأدبي والترجمة السياقية",
+  "description": "قارئ أدبي ذكي ومحرك فهم حواري وترجمة سياقية متعددة المراحل مع معجم مركزي، ذاكرة كتاب، حماية من الحرق، وأطلس جغرافي تفاعلي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
